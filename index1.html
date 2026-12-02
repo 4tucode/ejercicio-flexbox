@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ejercicio Flexbox - Adivina el número</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background-color: #12151e;
+      color: #e2e8f0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    /* Header arriba a la izquierda */
+    header {
+      padding: 24px 36px;
+    }
+
+    header h1 {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: #f8fafc;
+    }
+
+    header h1 span {
+      color: #38bdf8;
+    }
+
+    /* Contenedor principal centrado */
+    main {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex: 1;
+      padding: 20px;
+    }
+
+    /* Tarjeta central */
+    .card {
+      background-color: #1e293b;
+      border: 2px solid #334155;
+      border-radius: 12px;
+      padding: 36px 40px;
+      width: 100%;
+      max-width: 440px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .card h2 {
+      font-size: 1.8rem;
+      line-height: 1.2;
+      color: #f8fafc;
+    }
+
+    /* Grupo horizontal para input y botón */
+    .form-group {
+      display: flex;
+      gap: 12px;
+    }
+
+    .form-group input {
+      flex: 1;
+      padding: 12px 14px;
+      font-size: 1rem;
+      background-color: #0f172a;
+      border: 2px solid #334155;
+      border-radius: 8px;
+      color: #f8fafc;
+      outline: none;
+    }
+
+    .form-group input:focus {
+      border-color: #38bdf8;
+    }
+
+    .form-group button {
+      padding: 12px 22px;
+      font-size: 1rem;
+      font-weight: 600;
+      background-color: #38bdf8;
+      color: #0f172a;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    .form-group button:hover {
+      background-color: #7dd3fc;
+    }
+
+    /* Texto explicativo inferior */
+    .instructions {
+      font-size: 0.92rem;
+      line-height: 1.5;
+      color: #94a3b8;
+    }
+
+    /* Footer centrado abajo */
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 0.85rem;
+      color: #64748b;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Ejercicio <span>Flexbox</span></h1>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Adivina<br>el número</h2>
+
+      <div class="form-group">
+        <input type="number" placeholder="Ej. 42" min="1" max="100">
+        <button type="button">Adivinar</button>
+      </div>
+
+      <p class="instructions">
+        Introduce un número entre 1 y 100 y pulsa el botón para comprobar si has acertado el número secreto.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Ejercicio Flexbox. Todos los derechos reservados.</p>
+  </footer>
+
+</body>
+</html>
